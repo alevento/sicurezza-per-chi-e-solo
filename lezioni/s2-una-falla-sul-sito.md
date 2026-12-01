@@ -164,4 +164,4 @@ Dalle lezioni precedenti (la spiegazione completa è nella lezione in cui sono c
 
 ---
 
-← [Lezione 6](06-la-truffa-del-bonifico.md) · [Indice](../README.md) · Lezione 7: *Difendere le persone: le misure che funzionano* (in uscita il 1 dicembre 2026)
+← [Lezione 6](06-la-truffa-del-bonifico.md) · [Indice](../README.md) · [Lezione 7: Difendere le persone: le misure che funzionano](07-difendersi-dalle-persone.md) →
