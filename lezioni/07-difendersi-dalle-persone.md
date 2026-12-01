@@ -31,6 +31,8 @@ Non serve metterlo ovunque il primo giorno. L'ordine che consiglio:
 
 Meglio un'app di autenticazione (codice a sei cifre che cambia ogni trenta secondi) che l'SMS: l'SMS si può intercettare o dirottare con una telefonata all'operatore. Se qualcuno ha solo il telefono fisso, esistono chiavette fisiche che costano poche decine di euro.
 
+L'app però non ferma la pagina finta in mezzo della lezione 6 (AiTM): il codice lo scrivi tu, e la pagina lo gira al servizio vero. Lì servono una passkey o una chiave fisica, che rispondono solo al dominio vero. Comincerei dagli account amministrativi e da chi fa i pagamenti.
+
 Il problema pratico più comune è l'**account condiviso**: `amministrazione@`, `info@`, `backup`. Con il secondo fattore non si condivide più. Si sceglie una persona responsabile, oppure si trasforma la casella condivisa in una cassetta a cui più persone accedono con il proprio account.
 
 ## SPF, DKIM e DMARC: cosa sono, senza giri
@@ -45,7 +47,7 @@ Sono tre righe nel DNS del tuo dominio. Dicono ai server di posta degli altri ch
 
 Un record DMARC di partenza è questo: `v=DMARC1; p=none; rua=mailto:dmarc@tuodominio.it`. Con `p=none` non blocchi niente, ma cominci a ricevere i rapporti: in un mese scopri chi spedisce a nome tuo (compresi il gestionale, il sito e qualche servizio che avevi dimenticato). Poi passi a `p=quarantine` e infine a `p=reject`.
 
-Senza DMARC, chiunque può spedire una mail con il tuo mittente e il server di chi la riceve non ha modo di saperlo.
+Senza DMARC, chi riceve una mail con il tuo mittente può controllare SPF e DKIM, ma non sa cosa vuoi che faccia quando non tornano. Nel dubbio spesso la consegna.
 
 ## Simulazioni di phishing, senza umiliare nessuno
 
